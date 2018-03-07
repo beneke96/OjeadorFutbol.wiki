@@ -12,3 +12,4 @@ Para manejar esta aplicación es tan simple como:
 
 
 # _**NO TIENE MAS CIENCIA...**_
+![](https://i0.wp.com/www.sopitas.com/wp-content/uploads/2016/10/kevin-hart-santa-claus-2.jpg?fit=900%2C506)
