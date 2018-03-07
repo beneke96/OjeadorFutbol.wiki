@@ -6,7 +6,7 @@ Para manejar esta aplicación es tan simple como:
 
 (Si le das a esta opción te llevará a la lista de jugadores que has guardado y donde tendrás la opción para modificar o eliminar)
 
-* _Agregar un nuevo jugador. _
+* _Agregar un nuevo jugador._
 
 (Con esta opción podrás guardar un nuevo jugador, rellenando los datos que te piden).
 
